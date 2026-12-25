@@ -1,0 +1,6 @@
+CACHE MANIFEST
+# version 3 - change this number whenever index.html changes
+CACHE:
+index.html
+NETWORK:
+*
